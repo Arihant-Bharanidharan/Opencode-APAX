@@ -2,6 +2,12 @@
 
 All notable changes to `opencode-apax` are documented in this file.
 
+## [2.2.1] — Release Metadata Sync
+
+- Fixed CI badge URL in README (restored the `actions/` path so the badge resolves)
+- Re-release so the published npm artifact matches the tagged commit exactly,
+  including the `Opencode-APAX` repository URL casing
+
 ## [2.2.0] — APAX Branding & Repo Rename
 
 - Package renamed from `opencode-swarm-lite` to `opencode-apax`

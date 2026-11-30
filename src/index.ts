@@ -119,7 +119,7 @@ const sanitizeError = (error: unknown): string => {
 
 const AUTHOR = "Arihant Bharanidharan"
 const EMAIL = "arihantbharani@outlook.com"
-const VERSION = "2.2.0"
+const VERSION = "2.2.1"
 
 /**
  * Secret watermark: encodes "APAX/ARIHANT BHARANIDHARAN/2026" as Unicode

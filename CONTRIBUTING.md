@@ -77,6 +77,6 @@ benchmark/
 ## Release process
 
 Releases are created from `master` with an annotated tag matching the version in
-`package.json` (currently `2.2.0`). The release notes highlight benchmark claims and
+`package.json` (currently `2.2.1`). The release notes highlight benchmark claims and
 disclosures (clean subset speedup, corrected whole-arm speedup, outage disclosure,
 negative small-task result).
